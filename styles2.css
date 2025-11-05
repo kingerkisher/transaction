@@ -1,0 +1,114 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.transaction {
+    background: #020B5A;
+    padding: 20px;
+    text-align: center;
+}
+
+.transaction h2 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.transaction .amount {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #28a745;
+    /* green tone for money */
+    margin: 10px 0;
+}
+
+.transaction .item {
+    font-size: 1rem;
+    color: #555;
+}
+
+.transaction-info {
+    background: #fff;
+    border-radius: 20px;
+    margin-top: -20px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-info h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    font-size: 0.95rem;
+    color: #444;
+    padding-bottom: 8px;
+    /* line under each item */
+}
+
+.details{
+    font-weight: bold;
+    color: #020B5A;
+}
+
+.info-item:last-child {
+    border-bottom: none;
+    /* remove line from last item */
+}
+
+.status.success {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.btn{
+    padding: 10px 20px;
+    font-size: 1rem;
+    width: 190px;
+    background: #020B5A;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.btn:hover {
+    background: #0141d1;
+}
+
+.btn2{
+    padding: 10px 20px;
+    font-size: 1rem;
+    width: 190px;
+    background: #fff;
+    color: black;
+    border: rgb(93, 86, 86) 1px solid;
+    border-radius: 25px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+.btn2:hover {
+    background: #0141d1;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.sub {
+    font-size: 1rem;
+    font-weight: lighter;
+    margin-bottom: 10px;
+}
